@@ -1,0 +1,21 @@
+# Build Rust
+/launcher/target/
+**/*.rs.bk
+*.pdb
+
+# Dados locais, logs, cache e saves (nunca subir para o GitHub)
+logs/
+cache/
+data/
+saves/
+*.log
+*.jsonl
+*.dmp
+*.tmp
+AconteseAMDLegacy.toml
+options.ini
+controls.ini
+motor_confiavel.txt
+
+# Binarios grandes (subir o ArchiveX.exe na aba Releases do GitHub)
+release/*.exe
